@@ -1,0 +1,497 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Lumina | Fine Dining Experience</title>
+    <meta
+      name="description"
+      content="Lumina offers an exquisite fine dining experience with gourmet cuisine, elegant ambiance, and impeccable service. Book your table today."
+    />
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,700;1,400&display=swap"
+      rel="stylesheet"
+    />
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css" />
+    <!-- Font Awesome for icons -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+  </head>
+
+  <body class="dark-theme">
+    <!-- Loader -->
+    <div class="loader-wrapper" id="loader">
+      <div class="loader"></div>
+      <div class="loader-text">LUMINA Restro</div>
+    </div>
+
+    <!-- Theme Toggle -->
+    <div class="theme-toggle" id="theme-toggle">
+      <i class="fas fa-moon"></i>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+      <div class="container nav-container">
+        <a href="#" class="logo">
+          <div class="logo-icon"><i class="fas fa-utensils"></i></div>
+          <div class="logo-text">LUMINA<span> RESTRO</span></div>
+        </a>
+
+        <ul class="nav-links" id="nav-links">
+          <li><a href="#home" class="nav-link active">Home</a></li>
+          <li><a href="#about" class="nav-link">About</a></li>
+          <li><a href="#menu" class="nav-link">Menu</a></li>
+          <li><a href="#gallery" class="nav-link">Gallery</a></li>
+          <li><a href="#testimonials" class="nav-link">Reviews</a></li>
+          <li><a href="#contact" class="nav-link">Contact Us</a></li>
+          <li>
+            <a href="#booking" class="btn btn-primary nav-btn">Book Table</a>
+          </li>
+        </ul>
+
+        <div class="hamburger" id="hamburger">
+          <span class="bar"></span>
+          <span class="bar"></span>
+          <span class="bar"></span>
+        </div>
+      </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+      <div class="hero-overlay"></div>
+      <div class="container hero-content">
+        <h1 class="hero-title reveal">
+          Exquisite <span>Flavors</span> for the Discerning Palate
+        </h1>
+        <p class="hero-subtitle reveal">
+          Experience culinary artistry in an atmosphere of refined elegance.
+        </p>
+        <div class="hero-btns reveal">
+          <a href="#menu" class="btn btn-primary">View Our Menu</a>
+          <a href="#booking" class="btn btn-secondary">Reserve Now</a>
+        </div>
+      </div>
+      <div class="scroll-indicator">
+        <span></span>
+      </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about section" id="about">
+      <div class="container">
+        <div class="about-wrapper">
+          <div class="about-content reveal">
+            <span class="section-subtitle">Our Story</span>
+            <h2 class="section-title">The Art of Fine <span>Dining</span></h2>
+            <p>
+              Founded on the principles of excellence and innovation, Lumina has
+              been a sanctuary for food connoisseurs since 2012. Our philosophy
+              is simple: source the finest ingredients and transform them into
+              unforgettable experiences.
+            </p>
+            <p>
+              Every dish is a masterpiece, meticulously crafted by our
+              world-renowned chefs who push the boundaries of traditional
+              cuisine while honoring the heritage of flavor.
+            </p>
+            <div class="about-stats">
+              <div class="stat-item">
+                <span class="stat-num">12+</span>
+                <span class="stat-text">Years of Excellence</span>
+              </div>
+              <div class="stat-item">
+                <span class="stat-num">24</span>
+                <span class="stat-text">Michelin Stars</span>
+              </div>
+            </div>
+          </div>
+          <div class="about-image reveal">
+            <div class="img-wrapper">
+              <img src="assets/gallery2.png" alt="Chef plating a dish" />
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Menu Section -->
+    <section class="menu section" id="menu">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-subtitle">Chef’s Choice</span>
+          <h2 class="section-title">Signature <span>Dishes</span></h2>
+        </div>
+
+        <div class="menu-filters reveal">
+          <button class="filter-btn active" data-filter="all">All</button>
+          <button class="filter-btn" data-filter="starters">Starters</button>
+          <button class="filter-btn" data-filter="mains">Mains</button>
+          <button class="filter-btn" data-filter="desserts">Desserts</button>
+        </div>
+
+        <div class="menu-controls reveal">
+          <label class="switch-label">Veg Only</label>
+          <label class="switch">
+            <input type="checkbox" id="veg-toggle" />
+            <span class="slider round"></span>
+          </label>
+        </div>
+
+        <div class="menu-grid reveal">
+          <!-- Menu Item 1 -->
+          <div class="menu-card" data-category="mains" data-type="non-veg">
+            <div class="menu-img">
+              <img
+                src="assets/dum.jpg"
+                alt="Dum Biryani"
+              />
+              <div class="diet-tag non-veg"><i class="fas fa-circle"></i></div>
+            </div>
+            <div class="menu-info">
+              <div class="menu-header">
+                <h3>Chicken Dum Biryani</h3>
+                <span class="price"> ₹ 350</span>
+              </div>
+              <p>
+                Aromatic basmati rice layered with tender chicken and secret
+                spices, slow-cooked to perfection.
+              </p>
+            </div>
+          </div>
+
+          <!-- Menu Item 2 -->
+          <div class="menu-card" data-category="mains" data-type="veg">
+            <div class="menu-img">
+              <img
+                src="assets/dish2.png"
+                alt="Wild Mushroom Risotto"
+              />
+              <div class="diet-tag veg"><i class="fas fa-circle"></i></div>
+            </div>
+            <div class="menu-info">
+              <div class="menu-header">
+                <h3>Wild Mushroom Risotto</h3>
+                <span class="price">₹ 450</span>
+              </div>
+              <p>
+                Creamy Arborio rice with a medley of wild mushrooms, finished
+                with white truffle oil and aged Parmesan.
+              </p>
+            </div>
+          </div>
+
+          <!-- Menu Item 3 -->
+          <div class="menu-card" data-category="starters" data-type="veg">
+            <div class="menu-img">
+              <img
+                src="https://images.unsplash.com/photo-1551183053-bf91a1d81141?q=80&w=1000"
+                alt="Truffle Pasta"
+              />
+              <div class="diet-tag veg"><i class="fas fa-circle"></i></div>
+            </div>
+            <div class="menu-info">
+              <div class="menu-header">
+                <h3>Truffle Pasta</h3>
+                <span class="price">₹ 220</span>
+              </div>
+              <p>
+                Hand-rolled pasta, wild mushroom ragu, aged Parmesan, fresh
+                black truffle shavings.
+              </p>
+            </div>
+          </div>
+
+          <!-- Menu Item 4 -->
+          <div class="menu-card" data-category="mains" data-type="non-veg">
+            <div class="menu-img">
+              <img
+                src="https://images.unsplash.com/photo-1485921325833-c519f76c4927?q=80&w=1000"
+                alt="Grilled Salmon"
+              />
+              <div class="diet-tag non-veg"><i class="fas fa-circle"></i></div>
+            </div>
+            <div class="menu-info">
+              <div class="menu-header">
+                <h3>Atlantic Grilled Salmon</h3>
+                <span class="price">₹ 650</span>
+              </div>
+              <p>
+                Pan-seared salmon fillet served with lemon-butter sauce and
+                seasonal garden vegetables.
+              </p>
+            </div>
+          </div>
+
+          <!-- Menu Item 5 -->
+          <div class="menu-card" data-category="desserts" data-type="veg">
+            <div class="menu-img">
+              <img
+                src="https://images.unsplash.com/photo-1624353365286-3f8d62daad51?q=80&w=1000"
+                alt="Lava Cake"
+              />
+              <div class="diet-tag veg"><i class="fas fa-circle"></i></div>
+            </div>
+            <div class="menu-info">
+              <div class="menu-header">
+                <h3>Midnight Lava Fondant</h3>
+                <span class="price">₹ 125</span>
+              </div>
+              <p>
+                70% dark chocolate, gold leaf, Madagascar vanilla bean gelato,
+                raspberry reduction.
+              </p>
+            </div>
+          </div>
+
+          <!-- Menu Item 6 -->
+          <!--<div class="menu-card" data-category="starters" data-type="non-veg">
+            <div class="menu-img">
+              <img src="https://images.unsplash.com/photo-1550317144-b38c5f09a8dd?q=80&w=1000" alt="Wagyu Sliders" />
+              <div class="diet-tag non-veg"><i class="fas fa-circle"></i></div>
+            </div>
+            <div class="menu-info">
+              <div class="menu-header">
+                <h3>Wagyu Beef Sliders</h3>
+                <span class="price">₹ 380</span>
+              </div>
+              <p>
+                Mini brioche buns with premium Wagyu beef, caramelised onions, and truffle aioli.
+              </p>
+            </div>
+          </div> -->
+
+          <!-- Menu Item 7 -->
+          <div class="menu-card" data-category="starters" data-type="veg">
+            <div class="menu-img">
+              <img
+                src="https://images.unsplash.com/photo-1573080496219-bb080dd4f877?q=80&w=1000"
+                alt="French Fries"
+              />
+              <div class="diet-tag veg"><i class="fas fa-circle"></i></div>
+            </div>
+            <div class="menu-info">
+              <div class="menu-header">
+                <h3>Truffle French Fries</h3>
+                <span class="price">₹ 125</span>
+              </div>
+              <p>
+                Golden crispy fries tossed in truffle oil and garnished with
+                parmesan and fresh parsley.
+              </p>
+            </div>
+          </div>
+
+          <!-- Menu Item 8 -->
+          <div class="menu-card" data-category="mains" data-type="non-veg">
+            <div class="menu-img">
+              <img
+                src="https://images.unsplash.com/photo-1544025162-d76694265947?q=80&w=1000"
+                alt="Lamb Chops"
+              />
+              <div class="diet-tag non-veg"><i class="fas fa-circle"></i></div>
+            </div>
+            <div class="menu-info">
+              <div class="menu-header">
+                <h3>Herb-Crusted Lamb Chops</h3>
+                <span class="price">₹ 780</span>
+              </div>
+              <p>
+                Succulent lamb chops marinated in herbs, served with garlic
+                mashed potatoes and red wine glaze.
+              </p>
+            </div>
+          </div>
+
+          <!-- Menu Item 9 -->
+          <div class="menu-card" data-category="desserts" data-type="veg">
+            <div class="menu-img">
+              <img
+                src="https://images.unsplash.com/photo-1571877227200-a0d98ea607e9?q=80&w=1000"
+                alt="Tiramisu"
+              />
+              <div class="diet-tag veg"><i class="fas fa-circle"></i></div>
+            </div>
+            <div class="menu-info">
+              <div class="menu-header">
+                <h3>Classic Tiramisu</h3>
+                <span class="price">₹ 180</span>
+              </div>
+              <p>
+                Layers of coffee-soaked ladyfingers and creamy mascarpone,
+                dusted with premium cocoa.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section class="gallery section" id="gallery">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-subtitle">Visual Journey</span>
+          <h2 class="section-title">Our <span>Ambiance</span></h2>
+        </div>
+        <div class="gallery-grid reveal">
+          <div class="gallery-item">
+            <img src="assets/hero.png" alt="Restaurant Interior" />
+            <div class="gallery-overlay">
+              <i class="fas fa-expand"></i>
+            </div>
+          </div>
+          <div class="gallery-item">
+            <img src="assets/gallery1.png" alt="Wine Bar" />
+            <div class="gallery-overlay">
+              <i class="fas fa-expand"></i>
+            </div>
+          </div>
+          <div class="gallery-item">
+            <img src="assets/gallery2.png" alt="Chef at Work" />
+            <div class="gallery-overlay">
+              <i class="fas fa-expand"></i>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section class="testimonials section" id="testimonials">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-subtitle">Testimonials</span>
+          <h2 class="section-title">What Our <span>Guests</span> Say</h2>
+        </div>
+        <div class="testimonials-slider reveal">
+          <div class="testimonial-card">
+            <div class="quote-icon"><i class="fas fa-quote-left"></i></div>
+            <p>
+              "An absolute masterpiece. Every bite was a journey of flavors. The
+              atmosphere is sophisticated yet welcoming."
+            </p>
+            <div class="guest-info">
+              <h4>James Wilson</h4>
+              <span>Food Critic, The Daily Gourmet</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact & Booking -->
+    <section class="contact section" id="contact">
+      <div class="container">
+        <div class="contact-wrapper">
+          <div class="contact-info reveal">
+            <h2 class="section-title">Get in <span>Touch</span></h2>
+            <p>Have questions or special requests? We're here to assist you.</p>
+            <div class="info-list">
+              <div class="info-item">
+                <i class="fas fa-location-dot"></i>
+                <p>12-3-20 Elegance Building, Culinary District, Hyd 500090</p>
+              </div>
+              <div class="info-item">
+                <i class="fas fa-phone"></i>
+                <p>+91 9876543210</p>
+              </div>
+              <div class="info-item">
+                <i class="fas fa-envelope"></i>
+                <p>reservations@lumina.com</p>
+              </div>
+            </div>
+            <div class="social-links">
+              <a href="#"><i class="fab fa-instagram"></i></a>
+              <a href="#"><i class="fab fa-facebook"></i></a>
+              <a href="#"><i class="fab fa-twitter"></i></a>
+            </div>
+          </div>
+          <div class="contact-form-container reveal" id="booking">
+            <form id="contact-form" class="contact-form">
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="name">Name</label>
+                  <input
+                    type="text"
+                    id="name"
+                    placeholder="Your Name"
+                    required
+                  />
+                </div>
+                <div class="form-group">
+                  <label for="email">Email</label>
+                  <input
+                    type="email"
+                    id="email"
+                    placeholder="Your Email"
+                    required
+                  />
+                </div>
+              </div>
+              <div class="form-group">
+                <label for="date">Date & Time</label>
+                <input type="datetime-local" id="date" required />
+              </div>
+              <div class="form-group">
+                <label for="message">Message (Optional)</label>
+                <textarea
+                  id="message"
+                  rows="4"
+                  placeholder="Any special requests?"
+                ></textarea>
+              </div>
+              <button type="submit" class="btn btn-primary w-100">
+                Confirm Reservation
+              </button>
+            </form>
+            <div id="form-success" class="form-message success">
+              <i class="fas fa-check-circle"></i>
+              <p>Reservation request sent! We will confirm via email.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <div class="container">
+        <div class="footer-content">
+          <div class="footer-logo">
+            <a href="#" class="logo">LUMINA RESTRO <span></span></a>
+            <p>Elevating the art of dining since 2012.</p>
+          </div>
+          <div class="footer-links">
+            <h4>Quick Links</h4>
+            <ul>
+              <li><a href="#home">Home</a></li>
+              <li><a href="#menu">Menu</a></li>
+              <li><a href="#about">About</a></li>
+              <li><a href="#contact">Contact</a></li>
+            </ul>
+          </div>
+          <div class="footer-hours">
+            <h4>Opening Hours</h4>
+            <p>Mon - Thu: 5:00 PM - 11:00 PM</p>
+            <p>Fri - Sat: 5:00 PM - 12:00 AM</p>
+            <p>Sun: 12:00 PM - 10:00 PM</p>
+          </div>
+        </div>
+        <div class="footer-bottom">
+          <p>&copy; 2026 Lumina Dining Group. All rights reserved.</p>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="script.js"></script>
+  </body>
+</html>
